@@ -2,7 +2,6 @@
 
 A console-based **Candy Crush Game** developed in **C++** as a **Programming Fundamentals Semester Project** at FAST – National University of Computer and Emerging Sciences.
 
-This project implements the core mechanics of the classic Candy Crush game while applying fundamental programming concepts such as arrays, functions, loops, file handling, and modular programming.
 
 ---
 
