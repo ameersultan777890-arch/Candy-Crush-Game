@@ -35,25 +35,6 @@ This project implements the core mechanics of the classic Candy Crush game while
 
 ---
 
-## 📂 Project Files
-
-- `ProjectPrototype.cpp`
-- `highestScore`
-- `savedGame`
-- `PFLabProject.vcxproj`
-- `PFLabProject.vcxproj.filters`
-
----
-
-## ▶️ How to Run
-
-1. Clone this repository.
-2. Open the project in **Microsoft Visual Studio**.
-3. Build the solution.
-4. Run the project.
-
----
-
 ## 📚 Programming Concepts
 
 - Modular Programming
